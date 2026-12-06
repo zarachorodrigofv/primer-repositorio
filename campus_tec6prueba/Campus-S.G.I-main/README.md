@@ -18,7 +18,7 @@
 - HTML, CSS, JAVASCRIPT
 - MYSQL
 
-# autores  --- 7mo7ma :,c
+# autores  --- 7mo7ma
 Zaracho Rodrigo
 Franco Mrak
 Julian Marineli 
