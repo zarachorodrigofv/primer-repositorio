@@ -19,9 +19,9 @@
 - MYSQL
 
 # autores  --- 7mo7ma
-Zaracho Rodrigo
-Franco Mrak
-Julian Marineli 
-Galván lizandro
-Felipe Britez 
-Alejo Ortiz 
+Zaracho Rodrigo,
+Franco Mrak,
+Julian Marineli, 
+Galván lizandro,
+Felipe Britez, 
+Alejo Ortiz, 
