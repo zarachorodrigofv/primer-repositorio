@@ -18,8 +18,10 @@
 - HTML, CSS, JAVASCRIPT
 - MYSQL
 
-# o7  --- 7mo7ma :,c
-- Samira Zozaya (backend) <- carreo el proyecto :P
-- Yulian Lodolo (frontend 99% del diseño, creador del nombre y logo original)
-- Tobias Corrales (backend, organizador)
-- Abril Paz (logo nuevo)
+# autores  --- 7mo7ma :,c
+Zaracho Rodrigo
+Franco Mrak
+Julian Marineli 
+Galván lizandro
+Felipe Britez 
+Alejo Ortiz 
